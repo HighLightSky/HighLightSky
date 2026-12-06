@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img">
+<title>HighLightSky — Exploring intelligence. Engineering possibilities.</title><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091424"/><stop offset="1" stop-color="#1b112c"/></linearGradient><linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#abc8e5" opacity=".16"/></pattern><radialGradient id="glow"><stop stop-color="#38bdf8" stop-opacity=".22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient></defs>
+<rect width="960" height="310" rx="16" fill="url(#bg)"/><rect width="960" height="310" rx="16" fill="url(#grid)"/>
+<circle cx="785" cy="150" r="175" fill="url(#glow)"/>
+<g transform="translate(785 154)"><ellipse rx="42" ry="104" transform="rotate(-60)" fill="none" stroke="#38bdf8" opacity="0.17" stroke-width="1.25"/>
+<ellipse rx="51" ry="99" transform="rotate(-46)" fill="none" stroke="#a78bfa" opacity="0.21" stroke-width="1.25"/>
+<ellipse rx="60" ry="94" transform="rotate(-32)" fill="none" stroke="#38bdf8" opacity="0.24" stroke-width="1.25"/>
+<ellipse rx="69" ry="89" transform="rotate(-18)" fill="none" stroke="#a78bfa" opacity="0.28" stroke-width="1.25"/>
+<ellipse rx="78" ry="84" transform="rotate(-4)" fill="none" stroke="#38bdf8" opacity="0.31" stroke-width="1.25"/>
+<ellipse rx="87" ry="79" transform="rotate(10)" fill="none" stroke="#a78bfa" opacity="0.35" stroke-width="1.25"/>
+<ellipse rx="96" ry="74" transform="rotate(24)" fill="none" stroke="#38bdf8" opacity="0.38" stroke-width="1.25"/>
+<ellipse rx="105" ry="69" transform="rotate(38)" fill="none" stroke="#a78bfa" opacity="0.42" stroke-width="1.25"/>
+<ellipse rx="114" ry="64" transform="rotate(52)" fill="none" stroke="#38bdf8" opacity="0.45" stroke-width="1.25"/>
+<ellipse rx="123" ry="59" transform="rotate(66)" fill="none" stroke="#a78bfa" opacity="0.49" stroke-width="1.25"/>
+<ellipse rx="132" ry="54" transform="rotate(80)" fill="none" stroke="#38bdf8" opacity="0.52" stroke-width="1.25"/>
+<circle r="27" fill="#38bdf8" fill-opacity=".08"/><circle r="9" fill="#67e8f9"><animate attributeName="opacity" values="1;.55;1" dur="4s" repeatCount="indefinite"/></circle><circle r="3" fill="#a78bfa" cx="-93" cy="-58"/><circle r="4" fill="#67e8f9" cx="95" cy="47"/></g>
+<path d="M23 18h90m-90 0v23M937 292h-90m90 0v-23" stroke="#67e8f9" stroke-opacity=".5" fill="none"/>
+<g font-family="ui-monospace,Consolas,monospace"><circle cx="48" cy="53" r="5" fill="#6ee7b7"/><text x="62" y="57" font-size="13" letter-spacing="2.8" fill="#9fb3ce">SYSTEM ONLINE</text><text x="45" y="274" font-size="12" letter-spacing="2.5" fill="#8b9bb5">RESEARCH / BUILD / ITERATE</text></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="42" y="133" font-size="67" font-weight="700" letter-spacing="-3" fill="#f1f5f9">HighLight<tspan fill="url(#accent)">Sky</tspan></text><text x="46" y="173" font-size="19" font-weight="500" letter-spacing="2" fill="#b9c9e0">AI RESEARCH · SOFTWARE ENGINEERING</text><rect x="46" y="198" width="100" height="3" rx="1.5" fill="url(#accent)"/><text x="46" y="232" font-size="19" fill="#c4b5fd">Exploring intelligence. Engineering possibilities.</text></g>
+</svg>
