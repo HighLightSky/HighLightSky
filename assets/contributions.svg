@@ -1,3 +1,1256 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="160" viewBox="0 0 960 160" role="img">
-<title>Contribution calendar</title><rect x="1" y="1" width="958" height="158" rx="12" fill="#101824" stroke="#304052"/><g font-family="Arial,Helvetica,sans-serif"><text x="25" y="46" font-size="22" font-weight="700" fill="#e8eff8">Contribution activity</text><text x="25" y="81" font-size="16" fill="#a7bad0">Live calendar is awaiting its first successful update.</text><text x="25" y="115" font-size="14" fill="#67e8f9">Click to view the native GitHub contribution graph →</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img">
+<title>Real GitHub contribution activity</title>
+<rect x="1" y="1" width="958" height="313" rx="14" fill="#101824" stroke="#304052"/>
+<text x="26" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#dceaf7">CONTRIBUTION ACTIVITY</text>
+<text x="26" y="61" font-family="monospace" font-size="12" fill="#a7bad0">LAST 12 MONTHS  /  LIVE GITHUB DATA</text>
+<text x="934" y="36" text-anchor="end" font-family="monospace" font-size="22" fill="#67e8f9">497</text>
+<text x="934" y="57" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#9fb3ce">CONTRIBUTIONS</text>
+<g><title>2025-12-07: activity level 0 of 4</title>
+<path d="M116.0 108.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-14: activity level 0 of 4</title>
+<path d="M130.0 109.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-21: activity level 0 of 4</title>
+<path d="M144.0 111.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-08: activity level 1 of 4</title>
+<path d="M106.0 104.1l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M98.0 109.1l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M109.0 110.6l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2025-12-28: activity level 1 of 4</title>
+<path d="M158.0 103.7l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M150.0 108.7l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M161.0 110.2l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2025-12-15: activity level 0 of 4</title>
+<path d="M120.0 116.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-04: activity level 0 of 4</title>
+<path d="M172.0 115.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-22: activity level 0 of 4</title>
+<path d="M134.0 117.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-09: activity level 2 of 4</title>
+<path d="M96.0 100.2l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M88.0 105.2l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M99.0 106.7l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-11: activity level 0 of 4</title>
+<path d="M186.0 117.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-29: activity level 0 of 4</title>
+<path d="M148.0 119.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-16: activity level 0 of 4</title>
+<path d="M110.0 122.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-18: activity level 3 of 4</title>
+<path d="M200.0 87.4l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M192.0 92.4l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M203.0 93.9l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-05: activity level 0 of 4</title>
+<path d="M162.0 121.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-23: activity level 0 of 4</title>
+<path d="M124.0 124.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-25: activity level 0 of 4</title>
+<path d="M214.0 121.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-10: activity level 0 of 4</title>
+<path d="M86.0 126.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-12: activity level 0 of 4</title>
+<path d="M176.0 123.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-30: activity level 0 of 4</title>
+<path d="M138.0 125.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-01: activity level 0 of 4</title>
+<path d="M228.0 123.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-17: activity level 0 of 4</title>
+<path d="M100.0 128.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-19: activity level 2 of 4</title>
+<path d="M190.0 105.5l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M182.0 110.5l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M193.0 112.0l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-06: activity level 0 of 4</title>
+<path d="M152.0 127.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-08: activity level 2 of 4</title>
+<path d="M242.0 105.1l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M234.0 110.1l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M245.0 111.6l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2025-12-24: activity level 0 of 4</title>
+<path d="M114.0 130.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-26: activity level 0 of 4</title>
+<path d="M204.0 127.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-11: activity level 1 of 4</title>
+<path d="M76.0 122.4l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M68.0 127.4l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M79.0 128.9l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-13: activity level 0 of 4</title>
+<path d="M166.0 129.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-15: activity level 3 of 4</title>
+<path d="M256.0 95.0l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M248.0 100.0l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M259.0 101.5l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2025-12-31: activity level 0 of 4</title>
+<path d="M128.0 132.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-02: activity level 0 of 4</title>
+<path d="M218.0 129.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-18: activity level 0 of 4</title>
+<path d="M90.0 134.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-20: activity level 1 of 4</title>
+<path d="M180.0 121.6l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M172.0 126.6l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M183.0 128.1l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-02-22: activity level 0 of 4</title>
+<path d="M270.0 128.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-07: activity level 0 of 4</title>
+<path d="M142.0 133.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-09: activity level 3 of 4</title>
+<path d="M232.0 99.2l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M224.0 104.2l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M235.0 105.7l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2025-12-25: activity level 0 of 4</title>
+<path d="M104.0 136.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-27: activity level 0 of 4</title>
+<path d="M194.0 133.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-01: activity level 0 of 4</title>
+<path d="M284.0 130.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-12: activity level 0 of 4</title>
+<path d="M66.0 138.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-14: activity level 0 of 4</title>
+<path d="M156.0 135.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-16: activity level 1 of 4</title>
+<path d="M246.0 123.1l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M238.0 128.1l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M249.0 129.6l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-01: activity level 0 of 4</title>
+<path d="M118.0 138.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-03: activity level 0 of 4</title>
+<path d="M208.0 135.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-08: activity level 0 of 4</title>
+<path d="M298.0 132.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-19: activity level 0 of 4</title>
+<path d="M80.0 140.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-21: activity level 1 of 4</title>
+<path d="M170.0 127.7l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M162.0 132.7l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M173.0 134.2l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-02-23: activity level 0 of 4</title>
+<path d="M260.0 135.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-08: activity level 0 of 4</title>
+<path d="M132.0 140.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-10: activity level 1 of 4</title>
+<path d="M222.0 127.3l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M214.0 132.3l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M225.0 133.8l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-03-15: activity level 0 of 4</title>
+<path d="M312.0 134.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-26: activity level 0 of 4</title>
+<path d="M94.0 142.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-28: activity level 0 of 4</title>
+<path d="M184.0 139.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-02: activity level 0 of 4</title>
+<path d="M274.0 136.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-13: activity level 0 of 4</title>
+<path d="M56.0 144.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-15: activity level 0 of 4</title>
+<path d="M146.0 141.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-17: activity level 0 of 4</title>
+<path d="M236.0 139.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-22: activity level 0 of 4</title>
+<path d="M326.0 136.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-02: activity level 0 of 4</title>
+<path d="M108.0 144.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-04: activity level 0 of 4</title>
+<path d="M198.0 141.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-09: activity level 0 of 4</title>
+<path d="M288.0 138.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-20: activity level 0 of 4</title>
+<path d="M70.0 146.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-22: activity level 1 of 4</title>
+<path d="M160.0 133.8l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M152.0 138.8l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M163.0 140.3l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-02-24: activity level 0 of 4</title>
+<path d="M250.0 141.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-29: activity level 0 of 4</title>
+<path d="M340.0 138.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-09: activity level 0 of 4</title>
+<path d="M122.0 146.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-11: activity level 0 of 4</title>
+<path d="M212.0 143.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-16: activity level 0 of 4</title>
+<path d="M302.0 140.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2025-12-27: activity level 0 of 4</title>
+<path d="M84.0 148.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-29: activity level 0 of 4</title>
+<path d="M174.0 145.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-03: activity level 0 of 4</title>
+<path d="M264.0 143.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-05: activity level 4 of 4</title>
+<path d="M354.0 95.3l11 1.5 -8 5 -11 -1.5z" fill="#67e8f9" stroke="#101824" stroke-width=".6"/>
+<path d="M346.0 100.3l11 1.5v45l-11 -1.5z" fill="#67e8f9" fill-opacity=".67"/>
+<path d="M357.0 101.8l8 -5v45l-8 5z" fill="#67e8f9" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-16: activity level 1 of 4</title>
+<path d="M136.0 138.0l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M128.0 143.0l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M139.0 144.5l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-02-18: activity level 0 of 4</title>
+<path d="M226.0 145.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-23: activity level 0 of 4</title>
+<path d="M316.0 142.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-03: activity level 0 of 4</title>
+<path d="M98.0 150.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-05: activity level 0 of 4</title>
+<path d="M188.0 147.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-10: activity level 0 of 4</title>
+<path d="M278.0 144.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-12: activity level 1 of 4</title>
+<path d="M368.0 132.2l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M360.0 137.2l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M371.0 138.7l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-23: activity level 0 of 4</title>
+<path d="M150.0 149.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-25: activity level 0 of 4</title>
+<path d="M240.0 147.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-30: activity level 0 of 4</title>
+<path d="M330.0 144.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-10: activity level 0 of 4</title>
+<path d="M112.0 152.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-12: activity level 0 of 4</title>
+<path d="M202.0 149.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-17: activity level 0 of 4</title>
+<path d="M292.0 146.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-19: activity level 0 of 4</title>
+<path d="M382.0 144.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-30: activity level 0 of 4</title>
+<path d="M164.0 151.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-04: activity level 0 of 4</title>
+<path d="M254.0 149.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-06: activity level 3 of 4</title>
+<path d="M344.0 114.4l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M336.0 119.4l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M347.0 120.9l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-01-17: activity level 2 of 4</title>
+<path d="M126.0 134.1l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M118.0 139.1l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M129.0 140.6l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-02-19: activity level 1 of 4</title>
+<path d="M216.0 141.4l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M208.0 146.4l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M219.0 147.9l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-03-24: activity level 0 of 4</title>
+<path d="M306.0 148.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-26: activity level 0 of 4</title>
+<path d="M396.0 146.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-06: activity level 0 of 4</title>
+<path d="M178.0 153.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-11: activity level 0 of 4</title>
+<path d="M268.0 151.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-13: activity level 0 of 4</title>
+<path d="M358.0 148.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-24: activity level 0 of 4</title>
+<path d="M140.0 156.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-26: activity level 0 of 4</title>
+<path d="M230.0 153.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-31: activity level 1 of 4</title>
+<path d="M320.0 140.6l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M312.0 145.6l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M323.0 147.1l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-05-03: activity level 0 of 4</title>
+<path d="M410.0 147.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-13: activity level 1 of 4</title>
+<path d="M192.0 145.6l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M184.0 150.6l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M195.0 152.1l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-03-18: activity level 0 of 4</title>
+<path d="M282.0 152.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-20: activity level 0 of 4</title>
+<path d="M372.0 150.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-01-31: activity level 0 of 4</title>
+<path d="M154.0 157.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-05: activity level 0 of 4</title>
+<path d="M244.0 155.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-07: activity level 2 of 4</title>
+<path d="M334.0 132.5l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M326.0 137.5l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M337.0 139.0l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-05-10: activity level 0 of 4</title>
+<path d="M424.0 149.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-20: activity level 0 of 4</title>
+<path d="M206.0 157.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-25: activity level 0 of 4</title>
+<path d="M296.0 154.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-27: activity level 0 of 4</title>
+<path d="M386.0 152.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-07: activity level 0 of 4</title>
+<path d="M168.0 159.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-12: activity level 0 of 4</title>
+<path d="M258.0 157.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-14: activity level 0 of 4</title>
+<path d="M348.0 154.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-17: activity level 0 of 4</title>
+<path d="M438.0 151.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-27: activity level 0 of 4</title>
+<path d="M220.0 159.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-01: activity level 0 of 4</title>
+<path d="M310.0 156.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-04: activity level 0 of 4</title>
+<path d="M400.0 154.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-14: activity level 2 of 4</title>
+<path d="M182.0 141.7l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M174.0 146.7l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M185.0 148.2l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-03-19: activity level 0 of 4</title>
+<path d="M272.0 159.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-21: activity level 0 of 4</title>
+<path d="M362.0 156.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-24: activity level 0 of 4</title>
+<path d="M452.0 153.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-06: activity level 0 of 4</title>
+<path d="M234.0 161.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-08: activity level 2 of 4</title>
+<path d="M324.0 138.6l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M316.0 143.6l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M327.0 145.1l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-05-11: activity level 0 of 4</title>
+<path d="M414.0 155.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-21: activity level 0 of 4</title>
+<path d="M196.0 163.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-26: activity level 0 of 4</title>
+<path d="M286.0 160.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-28: activity level 0 of 4</title>
+<path d="M376.0 158.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-31: activity level 0 of 4</title>
+<path d="M466.0 155.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-13: activity level 0 of 4</title>
+<path d="M248.0 163.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-15: activity level 0 of 4</title>
+<path d="M338.0 160.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-18: activity level 0 of 4</title>
+<path d="M428.0 157.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-02-28: activity level 0 of 4</title>
+<path d="M210.0 165.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-02: activity level 0 of 4</title>
+<path d="M300.0 162.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-05: activity level 0 of 4</title>
+<path d="M390.0 160.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-07: activity level 0 of 4</title>
+<path d="M480.0 157.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-20: activity level 0 of 4</title>
+<path d="M262.0 165.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-22: activity level 0 of 4</title>
+<path d="M352.0 162.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-25: activity level 0 of 4</title>
+<path d="M442.0 159.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-07: activity level 0 of 4</title>
+<path d="M224.0 167.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-09: activity level 2 of 4</title>
+<path d="M314.0 144.7l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M306.0 149.7l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M317.0 151.2l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-05-12: activity level 0 of 4</title>
+<path d="M404.0 162.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-14: activity level 0 of 4</title>
+<path d="M494.0 159.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-27: activity level 0 of 4</title>
+<path d="M276.0 167.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-29: activity level 0 of 4</title>
+<path d="M366.0 164.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-01: activity level 0 of 4</title>
+<path d="M456.0 161.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-14: activity level 0 of 4</title>
+<path d="M238.0 169.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-16: activity level 0 of 4</title>
+<path d="M328.0 166.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-19: activity level 0 of 4</title>
+<path d="M418.0 163.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-21: activity level 0 of 4</title>
+<path d="M508.0 161.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-03: activity level 0 of 4</title>
+<path d="M290.0 168.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-06: activity level 0 of 4</title>
+<path d="M380.0 166.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-08: activity level 0 of 4</title>
+<path d="M470.0 163.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-21: activity level 0 of 4</title>
+<path d="M252.0 171.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-23: activity level 0 of 4</title>
+<path d="M342.0 168.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-26: activity level 0 of 4</title>
+<path d="M432.0 165.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-28: activity level 0 of 4</title>
+<path d="M522.0 163.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-10: activity level 2 of 4</title>
+<path d="M304.0 150.8l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M296.0 155.8l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M307.0 157.3l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-05-13: activity level 0 of 4</title>
+<path d="M394.0 168.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-15: activity level 0 of 4</title>
+<path d="M484.0 165.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-03-28: activity level 0 of 4</title>
+<path d="M266.0 173.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-30: activity level 0 of 4</title>
+<path d="M356.0 170.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-02: activity level 0 of 4</title>
+<path d="M446.0 167.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-05: activity level 0 of 4</title>
+<path d="M536.0 165.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-17: activity level 0 of 4</title>
+<path d="M318.0 172.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-20: activity level 0 of 4</title>
+<path d="M408.0 170.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-22: activity level 0 of 4</title>
+<path d="M498.0 167.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-04: activity level 1 of 4</title>
+<path d="M280.0 165.0l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M272.0 170.0l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M283.0 171.5l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-05-07: activity level 0 of 4</title>
+<path d="M370.0 172.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-09: activity level 0 of 4</title>
+<path d="M460.0 169.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-12: activity level 0 of 4</title>
+<path d="M550.0 166.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-24: activity level 0 of 4</title>
+<path d="M332.0 174.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-27: activity level 0 of 4</title>
+<path d="M422.0 171.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-29: activity level 0 of 4</title>
+<path d="M512.0 169.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-11: activity level 3 of 4</title>
+<path d="M294.0 144.9l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M286.0 149.9l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M297.0 151.4l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-05-14: activity level 0 of 4</title>
+<path d="M384.0 174.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-16: activity level 0 of 4</title>
+<path d="M474.0 171.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-19: activity level 0 of 4</title>
+<path d="M564.0 168.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-01: activity level 0 of 4</title>
+<path d="M346.0 176.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-03: activity level 0 of 4</title>
+<path d="M436.0 173.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-06: activity level 0 of 4</title>
+<path d="M526.0 171.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-18: activity level 0 of 4</title>
+<path d="M308.0 178.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-21: activity level 0 of 4</title>
+<path d="M398.0 176.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-23: activity level 0 of 4</title>
+<path d="M488.0 173.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-26: activity level 0 of 4</title>
+<path d="M578.0 170.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-08: activity level 0 of 4</title>
+<path d="M360.0 178.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-10: activity level 0 of 4</title>
+<path d="M450.0 175.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-13: activity level 0 of 4</title>
+<path d="M540.0 173.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-04-25: activity level 0 of 4</title>
+<path d="M322.0 180.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-28: activity level 0 of 4</title>
+<path d="M412.0 178.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-30: activity level 0 of 4</title>
+<path d="M502.0 175.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-02: activity level 0 of 4</title>
+<path d="M592.0 172.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-15: activity level 0 of 4</title>
+<path d="M374.0 180.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-17: activity level 0 of 4</title>
+<path d="M464.0 177.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-20: activity level 0 of 4</title>
+<path d="M554.0 174.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-02: activity level 0 of 4</title>
+<path d="M336.0 182.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-04: activity level 0 of 4</title>
+<path d="M426.0 179.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-07: activity level 0 of 4</title>
+<path d="M516.0 177.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-09: activity level 0 of 4</title>
+<path d="M606.0 174.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-22: activity level 0 of 4</title>
+<path d="M388.0 182.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-24: activity level 0 of 4</title>
+<path d="M478.0 179.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-27: activity level 0 of 4</title>
+<path d="M568.0 176.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-09: activity level 0 of 4</title>
+<path d="M350.0 184.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-11: activity level 0 of 4</title>
+<path d="M440.0 181.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-14: activity level 0 of 4</title>
+<path d="M530.0 179.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-16: activity level 0 of 4</title>
+<path d="M620.0 176.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-29: activity level 0 of 4</title>
+<path d="M402.0 184.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-01: activity level 0 of 4</title>
+<path d="M492.0 181.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-03: activity level 0 of 4</title>
+<path d="M582.0 178.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-16: activity level 0 of 4</title>
+<path d="M364.0 186.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-18: activity level 0 of 4</title>
+<path d="M454.0 183.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-21: activity level 0 of 4</title>
+<path d="M544.0 181.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-23: activity level 0 of 4</title>
+<path d="M634.0 178.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-05: activity level 0 of 4</title>
+<path d="M416.0 186.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-08: activity level 0 of 4</title>
+<path d="M506.0 183.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-10: activity level 0 of 4</title>
+<path d="M596.0 180.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-23: activity level 0 of 4</title>
+<path d="M378.0 188.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-25: activity level 0 of 4</title>
+<path d="M468.0 185.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-28: activity level 0 of 4</title>
+<path d="M558.0 182.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-30: activity level 0 of 4</title>
+<path d="M648.0 180.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-12: activity level 0 of 4</title>
+<path d="M430.0 187.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-15: activity level 0 of 4</title>
+<path d="M520.0 185.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-17: activity level 0 of 4</title>
+<path d="M610.0 182.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-05-30: activity level 0 of 4</title>
+<path d="M392.0 190.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-02: activity level 0 of 4</title>
+<path d="M482.0 187.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-04: activity level 0 of 4</title>
+<path d="M572.0 184.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-06: activity level 2 of 4</title>
+<path d="M662.0 162.1l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M654.0 167.1l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M665.0 168.6l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-06-19: activity level 0 of 4</title>
+<path d="M444.0 189.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-22: activity level 0 of 4</title>
+<path d="M534.0 187.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-24: activity level 0 of 4</title>
+<path d="M624.0 184.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-06: activity level 0 of 4</title>
+<path d="M406.0 192.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-09: activity level 0 of 4</title>
+<path d="M496.0 189.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-11: activity level 0 of 4</title>
+<path d="M586.0 186.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-13: activity level 0 of 4</title>
+<path d="M676.0 184.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-26: activity level 0 of 4</title>
+<path d="M458.0 191.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-29: activity level 1 of 4</title>
+<path d="M548.0 179.0l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M540.0 184.0l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M551.0 185.5l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-08-31: activity level 0 of 4</title>
+<path d="M638.0 186.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-13: activity level 0 of 4</title>
+<path d="M420.0 194.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-16: activity level 0 of 4</title>
+<path d="M510.0 191.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-18: activity level 0 of 4</title>
+<path d="M600.0 188.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-20: activity level 0 of 4</title>
+<path d="M690.0 185.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-03: activity level 0 of 4</title>
+<path d="M472.0 193.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-05: activity level 0 of 4</title>
+<path d="M562.0 190.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-07: activity level 4 of 4</title>
+<path d="M652.0 143.2l11 1.5 -8 5 -11 -1.5z" fill="#67e8f9" stroke="#101824" stroke-width=".6"/>
+<path d="M644.0 148.2l11 1.5v45l-11 -1.5z" fill="#67e8f9" fill-opacity=".67"/>
+<path d="M655.0 149.7l8 -5v45l-8 5z" fill="#67e8f9" fill-opacity=".40"/>
+</g>
+<g><title>2026-06-20: activity level 0 of 4</title>
+<path d="M434.0 195.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-23: activity level 0 of 4</title>
+<path d="M524.0 193.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-25: activity level 0 of 4</title>
+<path d="M614.0 190.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-27: activity level 0 of 4</title>
+<path d="M704.0 187.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-10: activity level 0 of 4</title>
+<path d="M486.0 195.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-12: activity level 0 of 4</title>
+<path d="M576.0 192.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-14: activity level 0 of 4</title>
+<path d="M666.0 190.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-06-27: activity level 0 of 4</title>
+<path d="M448.0 197.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-30: activity level 0 of 4</title>
+<path d="M538.0 195.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-01: activity level 0 of 4</title>
+<path d="M628.0 192.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-04: activity level 0 of 4</title>
+<path d="M718.0 189.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-17: activity level 0 of 4</title>
+<path d="M500.0 197.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-19: activity level 0 of 4</title>
+<path d="M590.0 194.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-21: activity level 0 of 4</title>
+<path d="M680.0 192.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-04: activity level 0 of 4</title>
+<path d="M462.0 199.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-06: activity level 0 of 4</title>
+<path d="M552.0 197.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-08: activity level 4 of 4</title>
+<path d="M642.0 149.3l11 1.5 -8 5 -11 -1.5z" fill="#67e8f9" stroke="#101824" stroke-width=".6"/>
+<path d="M634.0 154.3l11 1.5v45l-11 -1.5z" fill="#67e8f9" fill-opacity=".67"/>
+<path d="M645.0 155.8l8 -5v45l-8 5z" fill="#67e8f9" fill-opacity=".40"/>
+</g>
+<g><title>2026-10-11: activity level 1 of 4</title>
+<path d="M732.0 181.6l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M724.0 186.6l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M735.0 188.1l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-07-24: activity level 0 of 4</title>
+<path d="M514.0 199.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-26: activity level 0 of 4</title>
+<path d="M604.0 196.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-28: activity level 0 of 4</title>
+<path d="M694.0 193.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-11: activity level 0 of 4</title>
+<path d="M476.0 201.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-13: activity level 0 of 4</title>
+<path d="M566.0 198.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-15: activity level 0 of 4</title>
+<path d="M656.0 196.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-18: activity level 3 of 4</title>
+<path d="M746.0 161.5l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M738.0 166.5l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M749.0 168.0l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-07-31: activity level 0 of 4</title>
+<path d="M528.0 201.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-02: activity level 0 of 4</title>
+<path d="M618.0 198.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-05: activity level 0 of 4</title>
+<path d="M708.0 195.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-07-18: activity level 0 of 4</title>
+<path d="M490.0 203.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-20: activity level 0 of 4</title>
+<path d="M580.0 200.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-22: activity level 0 of 4</title>
+<path d="M670.0 198.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-25: activity level 2 of 4</title>
+<path d="M760.0 175.4l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M752.0 180.4l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M763.0 181.9l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-08-07: activity level 0 of 4</title>
+<path d="M542.0 203.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-09: activity level 1 of 4</title>
+<path d="M632.0 190.4l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M624.0 195.4l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M635.0 196.9l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-10-12: activity level 2 of 4</title>
+<path d="M722.0 177.7l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M714.0 182.7l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M725.0 184.2l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-07-25: activity level 0 of 4</title>
+<path d="M504.0 205.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-27: activity level 0 of 4</title>
+<path d="M594.0 202.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-29: activity level 0 of 4</title>
+<path d="M684.0 200.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-01: activity level 0 of 4</title>
+<path d="M774.0 197.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-14: activity level 0 of 4</title>
+<path d="M556.0 205.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-16: activity level 0 of 4</title>
+<path d="M646.0 202.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-19: activity level 2 of 4</title>
+<path d="M736.0 179.6l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M728.0 184.6l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M739.0 186.1l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-08-01: activity level 0 of 4</title>
+<path d="M518.0 207.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-03: activity level 0 of 4</title>
+<path d="M608.0 204.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-06: activity level 0 of 4</title>
+<path d="M698.0 201.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-08: activity level 1 of 4</title>
+<path d="M788.0 189.2l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M780.0 194.2l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M791.0 195.7l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-08-21: activity level 0 of 4</title>
+<path d="M570.0 206.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-23: activity level 0 of 4</title>
+<path d="M660.0 204.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-26: activity level 1 of 4</title>
+<path d="M750.0 191.5l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M742.0 196.5l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M753.0 198.0l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-08-08: activity level 0 of 4</title>
+<path d="M532.0 209.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-10: activity level 0 of 4</title>
+<path d="M622.0 206.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-13: activity level 3 of 4</title>
+<path d="M712.0 171.8l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M704.0 176.8l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M715.0 178.3l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-15: activity level 1 of 4</title>
+<path d="M802.0 191.1l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M794.0 196.1l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M805.0 197.6l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-08-28: activity level 0 of 4</title>
+<path d="M584.0 208.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-30: activity level 0 of 4</title>
+<path d="M674.0 206.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-02: activity level 1 of 4</title>
+<path d="M764.0 193.4l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M756.0 198.4l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M767.0 199.9l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-08-15: activity level 0 of 4</title>
+<path d="M546.0 211.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-17: activity level 0 of 4</title>
+<path d="M636.0 208.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-20: activity level 2 of 4</title>
+<path d="M726.0 185.7l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M718.0 190.7l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M729.0 192.2l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-22: activity level 0 of 4</title>
+<path d="M816.0 203.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-04: activity level 0 of 4</title>
+<path d="M598.0 210.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-07: activity level 2 of 4</title>
+<path d="M688.0 188.0l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M680.0 193.0l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M691.0 194.5l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-09: activity level 0 of 4</title>
+<path d="M778.0 205.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-22: activity level 0 of 4</title>
+<path d="M560.0 213.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-24: activity level 0 of 4</title>
+<path d="M650.0 210.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-27: activity level 3 of 4</title>
+<path d="M740.0 175.6l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M732.0 180.6l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M743.0 182.1l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-29: activity level 0 of 4</title>
+<path d="M830.0 204.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-11: activity level 0 of 4</title>
+<path d="M612.0 212.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-14: activity level 3 of 4</title>
+<path d="M702.0 177.9l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M694.0 182.9l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M705.0 184.4l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-16: activity level 0 of 4</title>
+<path d="M792.0 207.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-08-29: activity level 0 of 4</title>
+<path d="M574.0 214.9l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-01: activity level 0 of 4</title>
+<path d="M664.0 212.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-03: activity level 4 of 4</title>
+<path d="M754.0 164.5l11 1.5 -8 5 -11 -1.5z" fill="#67e8f9" stroke="#101824" stroke-width=".6"/>
+<path d="M746.0 169.5l11 1.5v45l-11 -1.5z" fill="#67e8f9" fill-opacity=".67"/>
+<path d="M757.0 171.0l8 -5v45l-8 5z" fill="#67e8f9" fill-opacity=".40"/>
+</g>
+<g><title>2026-12-06: activity level 1 of 4</title>
+<path d="M844.0 196.8l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M836.0 201.8l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M847.0 203.3l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-09-18: activity level 0 of 4</title>
+<path d="M626.0 214.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-21: activity level 3 of 4</title>
+<path d="M716.0 179.8l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M708.0 184.8l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M719.0 186.3l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-23: activity level 0 of 4</title>
+<path d="M806.0 209.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-05: activity level 0 of 4</title>
+<path d="M588.0 216.8l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-08: activity level 3 of 4</title>
+<path d="M678.0 182.1l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M670.0 187.1l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M681.0 188.6l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-10: activity level 0 of 4</title>
+<path d="M768.0 211.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-25: activity level 0 of 4</title>
+<path d="M640.0 216.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-28: activity level 1 of 4</title>
+<path d="M730.0 203.7l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M722.0 208.7l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M733.0 210.2l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-30: activity level 0 of 4</title>
+<path d="M820.0 211.0l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-09-12: activity level 0 of 4</title>
+<path d="M602.0 218.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-15: activity level 2 of 4</title>
+<path d="M692.0 196.0l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M684.0 201.0l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M695.0 202.5l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-17: activity level 0 of 4</title>
+<path d="M782.0 213.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-02: activity level 0 of 4</title>
+<path d="M654.0 218.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-04: activity level 2 of 4</title>
+<path d="M744.0 195.6l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M736.0 200.6l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M747.0 202.1l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-09-19: activity level 0 of 4</title>
+<path d="M616.0 220.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-22: activity level 3 of 4</title>
+<path d="M706.0 185.9l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M698.0 190.9l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M709.0 192.4l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-24: activity level 1 of 4</title>
+<path d="M796.0 205.2l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M788.0 210.2l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M799.0 211.7l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-10-09: activity level 3 of 4</title>
+<path d="M668.0 188.2l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M660.0 193.2l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M671.0 194.7l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-11: activity level 1 of 4</title>
+<path d="M758.0 207.5l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M750.0 212.5l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M761.0 214.0l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-09-26: activity level 0 of 4</title>
+<path d="M630.0 222.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-29: activity level 1 of 4</title>
+<path d="M720.0 209.8l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M712.0 214.8l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M723.0 216.3l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-12-01: activity level 0 of 4</title>
+<path d="M810.0 217.1l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-16: activity level 3 of 4</title>
+<path d="M682.0 190.1l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M674.0 195.1l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M685.0 196.6l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-18: activity level 0 of 4</title>
+<path d="M772.0 219.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-03: activity level 0 of 4</title>
+<path d="M644.0 224.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-05: activity level 3 of 4</title>
+<path d="M734.0 189.7l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M726.0 194.7l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M737.0 196.2l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-10-23: activity level 2 of 4</title>
+<path d="M696.0 204.0l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M688.0 209.0l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M699.0 210.5l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-25: activity level 0 of 4</title>
+<path d="M786.0 221.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-10: activity level 3 of 4</title>
+<path d="M658.0 194.3l11 1.5 -8 5 -11 -1.5z" fill="#36b7cb" stroke="#101824" stroke-width=".6"/>
+<path d="M650.0 199.3l11 1.5v32l-11 -1.5z" fill="#36b7cb" fill-opacity=".67"/>
+<path d="M661.0 200.8l8 -5v32l-8 5z" fill="#36b7cb" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-12: activity level 1 of 4</title>
+<path d="M748.0 213.6l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M740.0 218.6l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M751.0 220.1l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-10-30: activity level 1 of 4</title>
+<path d="M710.0 215.9l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M702.0 220.9l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M713.0 222.4l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-12-02: activity level 0 of 4</title>
+<path d="M800.0 223.2l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-10-17: activity level 2 of 4</title>
+<path d="M672.0 208.2l11 1.5 -8 5 -11 -1.5z" fill="#23869d" stroke="#101824" stroke-width=".6"/>
+<path d="M664.0 213.2l11 1.5v20l-11 -1.5z" fill="#23869d" fill-opacity=".67"/>
+<path d="M675.0 214.7l8 -5v20l-8 5z" fill="#23869d" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-19: activity level 0 of 4</title>
+<path d="M762.0 225.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-06: activity level 1 of 4</title>
+<path d="M724.0 217.8l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M716.0 222.8l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M727.0 224.3l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-10-24: activity level 1 of 4</title>
+<path d="M686.0 220.1l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M678.0 225.1l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M689.0 226.6l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-26: activity level 0 of 4</title>
+<path d="M776.0 227.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-13: activity level 1 of 4</title>
+<path d="M738.0 219.7l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M730.0 224.7l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M741.0 226.2l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-10-31: activity level 1 of 4</title>
+<path d="M700.0 222.0l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M692.0 227.0l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M703.0 228.5l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-12-03: activity level 0 of 4</title>
+<path d="M790.0 229.3l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-20: activity level 0 of 4</title>
+<path d="M752.0 231.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-07: activity level 4 of 4</title>
+<path d="M714.0 188.9l11 1.5 -8 5 -11 -1.5z" fill="#67e8f9" stroke="#101824" stroke-width=".6"/>
+<path d="M706.0 193.9l11 1.5v45l-11 -1.5z" fill="#67e8f9" fill-opacity=".67"/>
+<path d="M717.0 195.4l8 -5v45l-8 5z" fill="#67e8f9" fill-opacity=".40"/>
+</g>
+<g><title>2026-11-27: activity level 0 of 4</title>
+<path d="M766.0 233.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-14: activity level 1 of 4</title>
+<path d="M728.0 225.8l11 1.5 -8 5 -11 -1.5z" fill="#23536a" stroke="#101824" stroke-width=".6"/>
+<path d="M720.0 230.8l11 1.5v10l-11 -1.5z" fill="#23536a" fill-opacity=".67"/>
+<path d="M731.0 232.3l8 -5v10l-8 5z" fill="#23536a" fill-opacity=".40"/>
+</g>
+<g><title>2026-12-04: activity level 0 of 4</title>
+<path d="M780.0 235.4l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-21: activity level 0 of 4</title>
+<path d="M742.0 237.7l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-11-28: activity level 0 of 4</title>
+<path d="M756.0 239.6l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g><title>2026-12-05: activity level 0 of 4</title>
+<path d="M770.0 241.5l11 1.5 -8 5 -11 -1.5z" fill="#1c2b40" stroke="#101824" stroke-width=".6"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="12" fill="#9fb3ce"><text x="26" y="283">Less</text>
+<rect x="61" y="271" width="14" height="14" rx="3" fill="#1c2b40"/>
+<rect x="80" y="271" width="14" height="14" rx="3" fill="#23536a"/>
+<rect x="99" y="271" width="14" height="14" rx="3" fill="#23869d"/>
+<rect x="118" y="271" width="14" height="14" rx="3" fill="#36b7cb"/>
+<rect x="137" y="271" width="14" height="14" rx="3" fill="#67e8f9"/>
+<text x="160" y="283">More</text>
+<text x="934" y="283" text-anchor="end">Through 2026-12-06 · GitHub public contribution calendar</text></g></svg>
